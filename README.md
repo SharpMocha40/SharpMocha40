@@ -1,16 +1,13 @@
-## Hi there 👋
+# Sup, I'm SharpMocha40 🛰️
 
-<!--
-**SharpMocha40/SharpMocha40** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data engineer · Serbian & Greek speaker
 
-Here are some ideas to get you started:
+**When I'm not coding:** Into skateboarding and chess. Weekends are for side projects and long walks.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Toolbox:** JavaScript & React, C & Linux, Go & Docker, Kotlin, Python & pandas, Perl
+
+**On my radar:** debugging and Python
+
+**Quick intro:** Data engineer · Rust & WebAssembly.
+
+Feel free to reach out if something here resonates.
